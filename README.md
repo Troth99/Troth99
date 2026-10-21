@@ -38,7 +38,7 @@
 ## 🔗 Connect with Me
 
 - 📫 Email: `trothlol123456@gmail.com`
-- 🌐 Portfolio: [troth99.dev](https://troth99.dev)
+- 🌐 Portfolio: [troth99.dev](https://troth-dev.vercel.app/)
 
 ---
 
