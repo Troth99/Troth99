@@ -76,27 +76,6 @@ Entity Framework Core · Supabase Auth · Row Level Security · Database migrati
 
 ---
 
-## 🚀 Featured Projects
-
-### [AutoCrest](https://github.com/Troth99/autocrest)
-
-A full-stack vehicle management app for organizing vehicle details, service history, and expenses.
-
-Built with **Next.js, React, TypeScript, Tailwind CSS, and Supabase**, with Zod validation and Lingui translations.
-
-
-### [Job Board](https://github.com/Troth99/Job-Board-app)
-
-A full-stack hiring platform with job search, applications, company management, role-based access, and real-time notifications.
-
-Built with **React, TypeScript, Redux Toolkit, Node.js, Express, and MongoDB**, with JWT authentication and Google OAuth.
-
-### [Petopia](https://github.com/Troth99/petopia)
-
-A web app built with **JavaScript, Firebase, lit-html, Tailwind CSS, and Vite**.
-
----
-
 ## 🔗 Connect with Me
 
 - 📫 Email: [trothlol123456@gmail.com](mailto:trothlol123456@gmail.com)
